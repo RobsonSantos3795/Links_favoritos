@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Links Favoritos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Meus Links Favoritos</h1>
+    </header>
+    <main>
+        <section class="add-link-section">
+            <h2>Adicionar Novo Link</h2>
+            <form id="linkForm">
+                <input type="text" id="linkName" placeholder="Nome do Link" required>
+                <input type="url" id="linkUrl" placeholder="URL do Link" required>
+                <button type="submit">Adicionar</button>
+            </form>
+        </section>
+        <section class="links-list-section">
+            <h2>Links Salvos</h2>
+            <ul id="linksList">
+                </ul>
+            <p id="noLinksMessage">Nenhum link adicionado ainda.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

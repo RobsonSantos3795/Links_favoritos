@@ -1,0 +1,154 @@
+:root {
+    --lime-green: #A7FF83;
+    --green: #4CAF50;
+    --yellow: #FFEB3B;
+    --white: #FFFFFF;
+    --dark-green: #388E3C;
+    --background-color: #E8F5E9;
+    --text-color: #212121;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--green);
+    color: var(--white);
+    width: 100%;
+    text-align: center;
+    padding: 2rem 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+section {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: var(--dark-green);
+    margin-top: 0;
+    border-bottom: 2px solid var(--lime-green);
+    padding-bottom: 0.5rem;
+    font-size: 1.8rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input[type="text"],
+input[type="url"] {
+    padding: 0.8rem;
+    border: 2px solid var(--lime-green);
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="url"]:focus {
+    outline: none;
+    border-color: var(--yellow);
+    box-shadow: 0 0 5px var(--yellow);
+}
+
+button {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--dark-green);
+    transform: translateY(-2px);
+}
+
+#linksList {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#linksList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--background-color);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--yellow);
+    transition: background-color 0.3s ease;
+}
+
+#linksList li:hover {
+    background-color: #E0E0E0;
+}
+
+#linksList a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+#linksList a:hover {
+    color: var(--dark-green);
+}
+
+.delete-btn {
+    background-color: var(--lime-green);
+    color: var(--dark-green);
+    border: none;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: var(--yellow);
+}
+
+#noLinksMessage {
+    text-align: center;
+    color: #616161;
+}
